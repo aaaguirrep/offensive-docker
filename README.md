@@ -203,6 +203,7 @@ Offensive Docker is an image with the more used tools to create an pentest envir
 ##### :spider_web: Crawler
 
 - [hakrawler](https://github.com/hakluke/hakrawler)
+- [Darkmoon](https://github.com/ASCIT31/Dark-Moon) - Open source (GPLv3) autonomous penetration testing platform. 50 specialist agents over MCP, 80+ offensive tools, proof of exploitation on every finding, runs locally.
 - [Photon](https://github.com/s0md3v/Photon)
 - [gospider](https://github.com/jaeles-project/gospider)
 - [gau](https://github.com/lc/gau)
